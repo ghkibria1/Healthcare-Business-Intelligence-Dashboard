@@ -93,20 +93,6 @@ healthcare_bi_dashboard/
 4. **Visualisation:** Present KPI cards, trends and department comparisons in an interactive dashboard.
 5. **Business interpretation:** Identify departments or periods that merit further operational investigation. Do not infer causation from this synthetic dataset.
 
-## Portfolio improvements you can add
-
-- Replace CSV input with a SQL Server database connection.
-- Add role-based access and authentication before any real deployment.
-- Add a date/calendar dimension and star schema for Power BI.
-- Build a Power BI version using the same measures.
-- Add unit tests and data-quality checks.
-- Create a GitHub repository with screenshots and a short walkthrough video.
-
-## LinkedIn project description (adapt after running and validating)
-
-**Healthcare Business Intelligence Dashboard | Python, SQL, Streamlit, Power BI-style Analytics**
-
-Designed and developed an interactive healthcare BI dashboard using Python, Pandas, Plotly and SQL. The project uses a synthetic hospital encounter dataset to demonstrate KPI reporting across operational activity, waiting times, admission patterns, patient satisfaction and financial indicators.
 
 Implemented date, department and visit-type filters; monthly trend analysis; department comparisons; SQL analytical queries; and downloadable filtered data. The project demonstrates an end-to-end BI workflow from data preparation and analysis to interactive reporting and management-focused visualisation.
 
