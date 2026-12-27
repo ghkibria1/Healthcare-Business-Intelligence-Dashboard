@@ -1,5 +1,4 @@
 # Healthcare Business Intelligence Dashboard
-
 A complete, recruiter-friendly portfolio project built with **Python, Streamlit, Pandas, Plotly and SQL**.
 
 ## What this project demonstrates
